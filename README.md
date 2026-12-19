@@ -22,7 +22,7 @@ A static front-end clone of the Amazon homepage built with **HTML** and **CSS**.
 ## Project Structure
 
 ```text
-Amazon--Clone/
+amazon-clone/
 ├── amazon clone.html
 ├── amazon clone.css
 ├── amazon_logo.png
@@ -42,7 +42,7 @@ Amazon--Clone/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/SnehaKumari005/Amazon--Clone.git
+   git clone https://github.com/SnehaKumari005/amazon-clone.git
    ```
 2. Open the project folder.
 3. Double-click `amazon clone.html` (or open it with Live Server in VS Code) to view the page in your browser.
